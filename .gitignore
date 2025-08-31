@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.log
+
+# Test cache
+.pytest_cache/
+
+# Environments
+venv/
+.env
+.venv/
+
+# Editors & OS
+.idea/
+.vscode/
+.DS_Store
+
+# Data (runtime)
+data/contacts.json
+
+# Pipenv
+Pipfile.lock
